@@ -4,7 +4,7 @@
 
 This repository hosts the proposal materials for **AGIN Verified Identity** — an extension to the [A2A protocol](https://a2a-protocol.org/) providing issuer-backed agent identity with hardware-anchored trust tiers.
 
-- Proposal issue (a2aproject/A2A): TBD — will be opened after community pre-discussion
+- Proposal issue (a2aproject/A2A): [#2167](https://github.com/a2aproject/A2A/issues/2167)
 - Governance followed: [Extension and Binding Governance](https://a2a-protocol.org/dev/topics/extension-and-binding-governance/)
 - Target incubation name: `experimental-ext-agin-verified-identity` (requires a Maintainer sponsor)
 
